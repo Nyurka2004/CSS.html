@@ -1,0 +1,377 @@
+#parrafo1 {
+    color: brown;               /* Color de texto */
+    font-weight: bold;          /* Grosor de texto */
+    text-align: right;          /* Alineación de texto */
+}
+
+#parrafo2 {
+    color: green;
+    font-weight: 300;           /* “light” no es un valor válido; se usa 300 */
+    text-align: center;
+}
+
+#parrafo3 {
+    color: blue;
+    text-transform: uppercase;
+    text-align: justify;
+}
+
+
+.ClaseParrafos {
+    background-color: burlywood;
+    margin: 0 50px;             /* Equivalente a left y right */
+    padding: 20px;
+}
+
+#div1 {
+    background-color: burlywood;
+    margin: 20px;
+}
+
+#div2 {
+    background-color: burlywood;
+    margin-left: 20px;
+}
+
+#div3 {
+    background-color: burlywood;
+    margin: 40px 20px;          /* top/bottom 40px, left/right 20px */
+}
+
+#div4 {
+    background-color: burlywood;
+    margin: 40px;
+    padding: 20px;
+}
+
+#div5 {
+    background-color: burlywood;
+    margin: 20px;
+    padding: 40px 20px;         /* top/bottom 40px, left/right 20px */
+}
+
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+#cabecera {
+    background-color: antiquewhite;
+    padding: 10px;              /* Margen interno */
+    color: #539cdc;
+}
+
+#menu {
+    background-color: #337ab7;
+    padding: 10px;
+    margin-bottom: 5px;         /* Margen inferior */
+}
+
+a.item_menu {
+    color: white;               /* Color del texto */
+    text-decoration: none;      /* Sin subrayado */
+    padding: 10px 5px;          /* Vertical / Horizontal */
+    display: inline-block;      /* Para aplicar padding correctamente */
+}
+
+a.item_menu:hover {
+    background-color: #539cdc;  /* Color de fondo al pasar el cursor */
+}
+
+
+
+#footer {
+    background-color: #337ab7;
+    color: white;
+    padding: 10px;
+    box-shadow: 10px 5px 5px gray;  /* Sombra */
+    font-size: small;               /* Tamaño pequeño */
+}
+
+
+
+#img1 {
+    border: 5px solid red;      /* Tamaño, tipo y color del borde */
+    width: 20%;
+}
+
+#img2 {
+    width: 30%;
+    border-radius: 5%;          /* Bordes redondeados */
+    border: 2px solid rgb(114, 47, 47);
+}
+
+#img3 {
+    width: 30%;
+    opacity: 0.5;
+    transition: all 0.3s ease;  /* Transición suave */
+}
+
+#img3:hover {
+    opacity: 1;
+    width: 32%;
+}
+
+
+#fondo_color {
+    background-color: rgb(172, 241, 246);
+    height: 1500px;
+    width: 100%;
+    position: absolute;
+    z-index: -1;
+}
+
+#fondo_imagen {
+    background-image: url("img.png");
+    height: 1500px;
+    width: 100%;
+    position: absolute;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0.5;
+    z-index: -1;
+}
+
+#fondo_fijo {
+    background-image: url("paisaje.png");
+    height: 1500px;
+    width: 100%;
+    position: absolute;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0.3;
+    background-attachment: fixed;
+    z-index: -1;
+}
+ /*DEGRADADOS*/
+#deg1{
+    height: 200px;
+    background-image: linear-gradient(blue, skyblue);
+}
+
+#deg2{
+    height: 200px;
+    background-image: linear-gradient(blue, white,green);
+}
+
+#deg3{
+    height: 200px;
+    background-image: linear-gradient(to right,green,yellow);
+}
+
+/*FUENTE*/
+@font-face{
+    font-family: 'Instagram';
+    src: url('Instagram.ttf') format('truetype');
+    font-style: normal;
+    font-weight: normal;
+}
+
+#deg4{
+    font-family: Instagram;
+    font-size: 80px;
+    text-align: center;
+    color: white;
+    height: 400px;
+    background-image: linear-gradient(to right, #523FCF, #AF289D, #E8223C, #F6BA50);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+
+/*dropdown*/
+/*CONTENEDOR DEL DROPDOWN*/
+.dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+/*Menu desplegable (oculto por defecto)*/
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgb(0,0,0,0.2);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+ 
+/*Opciones dentro del dropdown*/
+.dropdown-content a{
+    color: #333;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+/*Efecto al pasar el ratón sobre una opción*/
+.dropdown-content a:hover{
+    background-color: #337ab7;
+    color: white;
+}
+
+/*Mostrar el menu al pasar el mouse sobre el contenedor*/
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+/*Cambiar color del boton al pasar el mouse*/
+.dropdown:hover .dropbtn{
+    background-color: #2980b9;
+}
+
+/*CUADRO DE COLOR*/
+.contenedor{
+    display: flex;
+}
+
+.div_izquierda{
+    width: 50%; /*Ambos divs ocuparan el 50% del ancho del contenedor*/
+    height: 400px;
+    background-color: greenyellow;
+    margin-right: 10px;
+}
+
+.div_derecha{
+    width: 50%;/*Ambos divs ocuparan el 50% del ancho del contenedor*/
+    background-color: aqua;
+}
+
+#transicion{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    transition: width 1s;
+}
+
+#transicion:hover{
+    width: 200px;
+}
+
+#animacion{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    animation-name: ejemplo1;
+    animation-duration: 3s;
+    position: relative;
+    animation-iteration-count: infinite;
+}
+
+@keyframes ejemplo1{
+    from{background-color: blue;}
+    to {background-color: red;}
+}
+
+#animacion2{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    animation-name: ejemplo2;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    position: relative;
+}
+
+@keyframes ejemplo2{
+    0%{left: 0px;top: 0px;}
+    25%{left: 200px; top: 0px;}
+    50%{left: 200px; top: 200px;}
+    75%{left: 0px; top: 200px;}
+    100%{left: 0px; top: 0px;}
+}
+
+#formulario {
+    width: 600px; /* Ancho total del formulario */
+    padding: 20px;
+}
+
+---
+
+/* Estilos de la tabla (estructura) */
+#formulario table {
+    border-collapse: collapse; /* Eliminar el espacio entre bordes */
+    width: 100%;
+}
+
+/* Estilos para las etiquetas (Nombre, Edad, Correo) */
+.etiqueta-form {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold; /* Negrita */
+    padding-right: 10px;
+    vertical-align: top; /* Alinear arriba si hay mucho texto */
+}
+
+/* Estilos para los campos de texto (input) */
+.campo-texto {
+    /* Estilos solicitados: Arial, 14px, Negrita, Letra azul */
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold; 
+    color: blue; /* Letra azul */
+    
+    /* Dimensiones y espaciado */
+    width: 100%; /* Ocupar todo el ancho disponible en la celda */
+    padding: 5px; [cite_start]/* Padding 5px [cite: 5, 9]*/
+    box-sizing: border-box; /* Incluir padding y borde en el ancho total */
+    
+    /* Separación entre campos (Margin 5px) */
+    margin-top: 5px;
+    margin-bottom: 5px; [cite_start]/* Margin 5px [cite: 6] */
+    
+    /* Estilo visual del borde */
+    border: 1px solid #ccc; 
+}
+
+/* Estilos para los botones (Enviar y Borrar) */
+.boton-form {
+    padding: 5px; [cite_start]/* Padding 5px [cite: 9] */
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    border-radius: 5px; [cite_start]/* Border radios 5px [cite: 11] */
+    margin-right: 10px; /* Espacio entre botones */
+}
+
+/* Estilo específico para el botón Enviar */
+.boton-enviar {
+    background-color: green;
+}
+
+/* Estilo específico para el botón Borrar */
+.boton-borrar {
+    background-color: red;
+}
+
+[cite_start]/* Método hover cambia a color más claro [cite: 12] */
+.boton-enviar:hover {
+    background-color: lightgreen; /* Un verde más claro */
+}
+
+.boton-borrar:hover {
+    background-color: lightcoral; /* Un rojo más claro */
+}
+
+/* Estilos para la celda que contiene los botones */
+.celda-botones {
+    text-align: left; /* Alinear los botones a la izquierda */
+    padding-top: 10px;
+}
+
+/* Opcional: Estilo para la cabecera "Tabla Col 1 Col2" */
+th {
+    text-align: left;
+    padding-bottom: 10px;
+}
+
+.tabla-col:first-child {
+    margin-right: 100px; /* Ajustar el espaciado si es necesario */
+}
